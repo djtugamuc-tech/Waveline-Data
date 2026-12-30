@@ -1,35 +1,35 @@
 {
   "countries": {
     "CH": {
-      "count": 492,
+      "count": 490,
       "file": "stations_CH.json",
-      "sha256": "db0c6c94563739df989a0a535ec702d4d5ecdfe5179e6a06e741fc1504005bfd"
+      "sha256": "992a0b0cd85d2a6249b6dc9e18a425d6f461c83dc0285f34f0ba4ab03f7780d0"
     },
     "DE": {
       "count": 496,
       "file": "stations_DE.json",
-      "sha256": "20489cef6744a81020724fe601279ee83a37ff564442a08e8598f562103682b0"
+      "sha256": "2a6fc856d7c42ade6dd99265241f8c02a6f24aeea78bc07f35c05aeba62d9e71"
     },
     "ES": {
       "count": 500,
       "file": "stations_ES.json",
-      "sha256": "6d7057d05b74f9b2f20507fc72ced247ef83f4420835a1fea90dcb5a19032f8e"
+      "sha256": "4ba143e33f7e27a69d0d52cb79c58c59919114bd0cba7553cb0e899781ecf02f"
     },
     "FR": {
-      "count": 498,
+      "count": 499,
       "file": "stations_FR.json",
-      "sha256": "3642e074bc9a2309147df3097d400d063798785c36d7ad4e534079357de66afa"
+      "sha256": "5f818d884b4e3917a2c7b62549b0acae4134c62f0360200553bc3b356f5dc511"
     },
     "NL": {
-      "count": 498,
+      "count": 497,
       "file": "stations_NL.json",
-      "sha256": "1218dfafca3d112caa7fb2a5701fb1ecd6fdc770a504be7c2355cc27fd5fa4b9"
+      "sha256": "ab5260a608e1cd76955717999238a98f3bb6d6e3ae76842a51e0d004c1b85586"
     },
     "PT": {
       "count": 499,
       "file": "stations_PT.json",
-      "sha256": "64de5f3791a864be08d69718a2a87030ddf241a33e62946c899b7377e64c313d"
+      "sha256": "bbb027e32c600e36e75e89e450f9a977d246d5c5ee035e9753448d75c8e747a3"
     }
   },
-  "updatedAt": "2026-12-29T12:53:23+00:00"
+  "updatedAt": "2026-12-30T12:03:32+00:00"
 }
